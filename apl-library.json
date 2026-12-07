@@ -2,7 +2,7 @@
   "name": "fastly",
   "package": "fastly",
   "version": "1.0.0",
-  "title": "مكتبة fastly — مكتبة fastly للغة APL للغة APL",
+  "title": "مكتبة fastly للغة APL",
   "description": "مكتبة fastly للغة APL. كلمات عربية للغة APL تلف حزمة fastly.",
   "entry": "fastly_funcs.py",
   "license": "PSF-2.0",
